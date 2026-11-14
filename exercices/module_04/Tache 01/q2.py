@@ -1,0 +1,5 @@
+phrase = input("Enter a phrase: ")
+print("First caracter :", phrase[0])
+print("Last caracter :", phrase[-1])
+print("Thes first 5 caracters:", phrase[0:5])
+print("Inversed phrase:", phrase[::-1])

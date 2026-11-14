@@ -1,0 +1,6 @@
+phrase = input("Entrez a phrase: ")
+mots = phrase.split()
+print("Liste de mots :", mots)
+print(Nombre total de mots :", len(mots)")
+phrase_assemble = "-".join(mots)
+print(Phrase avec des tirets :", phrase_assemble")
