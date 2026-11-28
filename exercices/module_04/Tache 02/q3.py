@@ -8,4 +8,3 @@ with open("valeurs.txt", "r") as fichier:
                 else:
                     fichier_haut.write(str(nombre) + "\n")
                     print("Les fichiers bas.txt et haut.txt ont ete crees !")
-                    
